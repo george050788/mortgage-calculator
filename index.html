@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mortgage Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Mortgage Calculator</h1>
+      <form id="mortgage-form" class="card">
+        <label>Home Price ($)<input id="homePrice" type="number" min="0" step="0.01" required /></label>
+        <label>Down Payment ($)<input id="downPayment" type="number" min="0" step="0.01" required /></label>
+        <label>Annual Interest Rate (%)<input id="annualRate" type="number" min="0" step="0.01" required /></label>
+        <label>Loan Term (years)<input id="loanTerm" type="number" min="1" step="1" required /></label>
+        <label>Annual Property Tax ($)<input id="propertyTax" type="number" min="0" step="0.01" value="0" /></label>
+        <label>Annual Home Insurance ($)<input id="homeInsurance" type="number" min="0" step="0.01" value="0" /></label>
+        <label>Monthly HOA ($)<input id="hoa" type="number" min="0" step="0.01" value="0" /></label>
+        <button type="submit">Calculate</button>
+      </form>
+      <section id="result" class="card hidden" aria-live="polite">
+        <h2>Results</h2>
+        <p><strong>Loan Amount:</strong> <span id="loanAmountOut"></span></p>
+        <p><strong>Monthly Principal & Interest:</strong> <span id="piOut"></span></p>
+        <p><strong>Estimated Total Monthly Payment:</strong> <span id="totalOut"></span></p>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
